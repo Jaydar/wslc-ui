@@ -1,4 +1,6 @@
 mod app;
+mod view;
+mod widget;
 
 use app::*;
 use leptos::prelude::*;

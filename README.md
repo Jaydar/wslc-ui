@@ -3,14 +3,12 @@ GUI manager for WSLc containers.
 
 
 
-# install
+## Run
 ```bash
-cargo install tauri-cli
-cargo install trunk
+cargo install tauri-cli --version ^2.0.0 --locked
+cargo install trunk --locked
 rustup target add wasm32-unknown-unknown
+
+cargo tauri dev
+
 ```
-
-
-## Recommended IDE Setup
-
-[VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer).
